@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.manifest.json
+*.verify.md
+.venv/
+.DS_Store
